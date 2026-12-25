@@ -6,7 +6,7 @@ This repository was meant to become an open source ECU tuning app for every plat
 
 LibreTune is a free and open source community project started by [RallyPat](https://github.com/RallyPat). It runs on Windows, macOS and Linux, and works with Speeduino, rusEFI, FOME and epicEFI.
 
-**[Get LibreTune](https://github.com/RallyPat/LibreTune#get-libretune)**. It's still young, so keep a copy of your tune.
+**[Get LibreTune](https://github.com/RallyPat/LibreTune#get-libretune)**.
 
 Found a bug or have an idea? Please [open an issue in LibreTune](https://github.com/RallyPat/LibreTune/issues).
 
