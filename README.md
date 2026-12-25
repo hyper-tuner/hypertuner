@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="/public/icons/logo.png" alt="HyperTuner" width="100">
-</p>
-
-<h1 align="center">HyperTuner</h1>
+# HyperTuner
 
 ## The desktop app is now LibreTune
 
